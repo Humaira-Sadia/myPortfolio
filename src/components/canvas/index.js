@@ -1,4 +1,4 @@
 import EarthCanvas from "./Earth";
-import BallCanvas from "./Ball";
+import BallScene from "./Ball";
 
-export { EarthCanvas, BallCanvas };
+export { EarthCanvas, BallScene };

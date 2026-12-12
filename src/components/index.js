@@ -1,4 +1,4 @@
-import { EarthCanvas, BallCanvas } from './canvas';
+import { EarthCanvas, BallScene } from './canvas';
 import Hero from './Hero';
 import Navbar from './Navbar';
 import About from './About';
@@ -16,5 +16,5 @@ export {
   Works,
   Contact,
   EarthCanvas, 
-  BallCanvas, 
+  BallScene, 
 }

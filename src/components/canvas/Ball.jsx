@@ -40,17 +40,14 @@ const Ball = (props) => {
   );
 };
 
-const BallCanvas = ({ icon }) => {
+const BallScene = ({ icon }) => {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
     const mediaQuery = window.matchMedia("(max-width: 500px)");
     setIsMobile(mediaQuery.matches);
 
-    const handleMediaQueryChange = (event) => {
-      setIsMobile(event.matches);
-    };
-
+    const handleMediaQueryChange = (event) => setIsMobile(event.matches);
     mediaQuery.addEventListener("change", handleMediaQueryChange);
 
     return () => {
@@ -59,15 +56,11 @@ const BallCanvas = ({ icon }) => {
   }, []);
 
   return (
-    <Canvas frameloop="demand" gl={{ preserveDrawingBuffer: true }}>
-      <Suspense fallback={CanvasLoader}>
-        <OrbitControls enableZoom={false} />
-        <Ball imgUrl={icon} isMobile={isMobile} />
-      </Suspense>
-
-      <Preload all />
-    </Canvas>
+    <Suspense fallback={null}>
+      <OrbitControls enableZoom={false} />
+      <Ball imgUrl={icon} isMobile={isMobile} />
+    </Suspense>
   );
 };
 
-export default BallCanvas;
+export default BallScene;

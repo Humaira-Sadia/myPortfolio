@@ -26,6 +26,21 @@ import {
   netflix,
   zudio,
   feastfi,
+  python,
+  java,
+  sql,
+  azure,
+  llm,
+  rag,
+  tensorflow,
+  fastapi,
+  flask,
+  nextjs,
+  express,
+  postgres,
+  jira,
+  streebo,
+  ditinex,
 } from "../assets";
 
 import news from "../assets/news.png";
@@ -40,12 +55,16 @@ export const navLinks = [
     title: "About",
   },
   {
-    id: "work",
-    title: "Work",
-  },
-  {
     id: "project",
     title: "Project",
+  },
+  {
+    id: "tech",
+    title: "Tech Stack",
+  },
+  {
+    id: "work",
+    title: "Experience",
   },
   {
     id: "contact",
@@ -55,77 +74,63 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Web Developer",
-    icon: web,
-  },
-  {
-    title: "React Native Developer",
+    title: "Full Stack Web Development",
     icon: mobile,
   },
   {
-    title: "Mern Developer",
+    title: "AI-Powered Application Development",
+    icon: creator,
+  },
+  {
+    title: "Machine Learning Solutions",
+    icon: web,
+  },
+  {
+    title: "Generative AI & LLM Integration",
+    icon: mobile,
+  },
+  {
+    title: "REST API & Backend Development",
     icon: backend,
   },
   {
-    title: "Android Developer",
-    icon: creator,
+    title: "Intelligent Chatbots & RAG Systems",
+    icon: mobile,
   },
 ];
 
 const technologies = [
-  {
-    name: "HTML 5",
-    icon: html,
-  },
-  {
-    name: "CSS 3",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
-  },
+  // Languages
+  { name: "Python", icon: python },
+  { name: "Java", icon: java },
+  { name: "JavaScript", icon: javascript },
+  { name: "SQL", icon: sql },
+
+  // Generative AI & ML
+  { name: "Azure OpenAI", icon: azure },
+  { name: "LLMs (GPT, Gemini)", icon: llm },
+  { name: "RAG & Vector DBs", icon: rag },
+  { name: "TensorFlow / Deep Learning", icon: tensorflow },
+
+  // Frameworks
+  { name: "FastAPI", icon: fastapi },
+  { name: "Flask", icon: flask },
+  { name: "React JS", icon: reactjs },
+  { name: "Redux Toolkit", icon: redux },
+  { name: "Next JS", icon: nextjs },
+  { name: "Node JS", icon: nodejs },
+  { name: "Express JS", icon: express },
+
+  // Databases
+  { name: "MongoDB", icon: mongodb },
+  { name: "PostgreSQL", icon: postgres },
+
+  // Tools & DevOps
+  { name: "Docker", icon: docker },
+  { name: "Git", icon: git },
+  { name: "Jira", icon: jira },
 ];
+
 const socialLinks = [
   {
     id: 1,
@@ -162,94 +167,49 @@ const socialLinks = [
 
 const experiences = [
   {
-    title: "Hybrid Flutter Application Developer",
-    company_name: "Ardent Computech pvt. ltd",
-    icon: ardent,
+    title: "Software Engineer (AI Engineer)",
+    company_name: "Streebo Inc",
+    icon: streebo,
     iconBg: "#E6DEDD",
-    date: "Jul-2024 - Aug-2024",
+    date: "May 2025 - Present",
     points: [
-      "User authentication with secure login and sign-up processes.",
-      "Integrated payment gateway for smooth transactions.",
-      "Flutter, Firebase, Tailwind CSS, Dart.",
+      "Built enterprise-grade Conversational AI and automation solutions using Microsoft Azure, Azure OpenAI, and NLP techniques.",
+      "Developed LLM-powered chatbot workflows (GPT-5.1, GPT-4.1, Google Gemini) covering intent detection, entity extraction, contextual response generation, and task automation.",
+      "Integrated AI assistants with enterprise systems via REST APIs to streamline self-service operations and business processes.",
+      "Applied prompt engineering and conversation design to build scalable AI workflows for customer support and enterprise use cases.",
+      "Authored 20+ architecture documents, technical designs, demos, and PoCs, collaborating with cross-functional teams to accelerate AI modernization.",
     ],
     tags: [
-      {
-        name: "Flutter",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Dart",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Firebase",
-        color: "pink-text-gradient",
-      },
+      { name: "Azure OpenAI", color: "blue-text-gradient" },
+      { name: "Python", color: "green-text-gradient" },
+      { name: "Prompt Engineering", color: "pink-text-gradient" },
+      { name: "REST APIs", color: "orange-text-gradient" },
     ],
-    github: "https://github.com/Humaira-Sadia/Ardent_Humaira_Sadia",
   },
   {
-    title: "Android App Developement Intern",
-    company_name: "CodSoft",
-    icon: codeSoft,
+    title: "Full Stack Developer (Intern)",
+    company_name: "Ditinex – The Next Digital Technology",
+    icon: ditinex,
     iconBg: "#E6DEDD",
-    date: "Jul-2023 - Aug-2023",
+    date: "Oct 2024 - May 2025",
     points: [
-      "Used a weather data API (e.g., OpenWeatherMap or Weather API) to fetch weather information.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Integrated with a service like Firebase Cloud Messaging (FCM).",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Built scalable MERN stack applications using React.js, Node.js, Express.js, and MongoDB.",
+      "Developed responsive UIs, integrated WebSockets for real-time communication, and implemented JWT-based authentication.",
+      "Managed version control with Git/GitHub and supported deployment using Nginx and server hosting.",
     ],
     tags: [
-      {
-        name: "Java",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "APIs",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Firebase Cloud Messaging (FCM)",
-        color: "pink-text-gradient",
-      },
+      { name: "React.js", color: "blue-text-gradient" },
+      { name: "Node.js", color: "green-text-gradient" },
+      { name: "MongoDB", color: "pink-text-gradient" },
+      { name: "WebSockets", color: "orange-text-gradient" },
     ],
-    github: "https://github.com/Humaira-Sadia/CODSOFT-Currency-Exchange-App",
-  },
-  {
-    title: "Web Developement and Design Intern",
-    company_name: "Sparks Foundation",
-    icon: sparks,
-    iconBg: "#E6DEDD",
-    date: "Nov-2022 - Dec-2022",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Managed and optimised dataBase faciliated Payment Gateway Integration.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-    ],
-    tags: [
-      {
-        name: "JavaScript",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Razorpay",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Payment Integration",
-        color: "pink-text-gradient",
-      },
-    ],
-    github: "https://github.com/Humaira-Sadia/Payment_Gateway",
   },
 ];
 
 const projects = [
   {
     name: "FeastFi",
-    description:
-      "FeastFi is a food delivery app built with Flutter and Firebase, offering a seamless, intuitive, and delightful ordering experience.",
+    description: "FeastFi is a food delivery app built with Flutter and Firebase, offering a seamless, intuitive, and delightful ordering experience.",
     tags: [
       {
         name: "Flutter",
@@ -270,8 +230,7 @@ const projects = [
   },
   {
     name: "Zudio_Reimagined",
-    description:
-      "Create a stunning Zudio frontend replica to master React and Tailwind CSS, exploring eCommerce and seamless UX.",
+    description: "Create a stunning Zudio frontend replica to master React and Tailwind CSS, exploring eCommerce and seamless UX.",
     tags: [
       {
         name: "react",
@@ -287,14 +246,12 @@ const projects = [
       },
     ],
     image: zudio,
-    source_code_link:
-      "https://github.com/Humaira-Sadia/API-Alchemists-Reimagine-Round1",
+    source_code_link: "https://github.com/Humaira-Sadia/API-Alchemists-Reimagine-Round1",
     liveDemo: "https://api-alchemists-reimagine-round1.vercel.app/",
   },
   {
     name: "Netflix_Reimagined",
-    description:
-      "Master React and Tailwind CSS by building a stunning Netflix frontend replica for seamless UX.",
+    description: "Master React and Tailwind CSS by building a stunning Netflix frontend replica for seamless UX.",
     tags: [
       {
         name: "react",
@@ -310,14 +267,12 @@ const projects = [
       },
     ],
     image: netflix,
-    source_code_link:
-      "https://github.com/Humaira-Sadia/API-Alchemists-Reimagine-Round2",
+    source_code_link: "https://github.com/Humaira-Sadia/API-Alchemists-Reimagine-Round2",
     liveDemo: "https://api-alchemists-reimagine-round2.vercel.app/",
   },
   {
     name: "Sumz",
-    description:
-      "Sumz summarizes articles from URLs into concise, informative three-paragraph summaries.",
+    description: "Sumz summarizes articles from URLs into concise, informative three-paragraph summaries.",
     tags: [
       {
         name: "react",
@@ -338,8 +293,7 @@ const projects = [
   },
   {
     name: "NewsApp",
-    description:
-      "Stay updated with the latest daily news across various categories, including technology, sports, entertainment, and more.",
+    description: "Stay updated with the latest daily news across various categories, including technology, sports, entertainment, and more.",
     tags: [
       {
         name: "react",
@@ -360,8 +314,7 @@ const projects = [
   },
   {
     name: "Sudoku",
-    description:
-      "Interactive Sudoku game site for fun, challenge, and brain exercise.",
+    description: "Interactive Sudoku game site for fun, challenge, and brain exercise.",
     tags: [
       {
         name: "HTML",
@@ -382,8 +335,7 @@ const projects = [
   },
   {
     name: "ResuBuild",
-    description:
-      "Online platform to create and format professional resumes effortlessly.",
+    description: "Online platform to create and format professional resumes effortlessly.",
     tags: [
       {
         name: "ReactJS",
@@ -404,8 +356,7 @@ const projects = [
   },
   {
     name: "MindMaze",
-    description:
-      "Android app: Quiz app developed in Android Studio using Java for interactive learning.",
+    description: "Android app: Quiz app developed in Android Studio using Java for interactive learning.",
     tags: [
       {
         name: "Android",

@@ -24,7 +24,7 @@ const Hero = () => {
           autoPlay
           muted
           loop
-          className="rotate-180 absolute top-[-180px] md:top-[-280px]  left-0 z[1] w-full md:h-full h-[70%] object-cover"
+          className="rotate-180 absolute top-[-180px] md:top-[-380px]  left-0 z[1] w-full md:h-full h-[70%] object-cover"
         >
           <source src={blackhole} />
         </video>
@@ -53,9 +53,9 @@ const Hero = () => {
               </h1>
 
               <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-                I develop 3D visuals ,
+                I build LLM-powered conversational AI
                 <br className="sm:block hidden" />
-                 user interfaces, and web applications
+                solutions and full-stack web applications
               </p>
             </div>
           </div>

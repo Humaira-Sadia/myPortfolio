@@ -43,19 +43,20 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-4 text-secondary text-[17px] leading-[30px]"
       >
-        I am a seasoned software engineer specializing in the development of
-        high-performance web applications and mobile apps. With a strong
-        foundation in computer science and mathematics, I bring a unique blend
-        of analytical skills and technical proficiency to my work. <br /> My expertise
-        lies in building robust applications using prominent JavaScript
-        frameworks, including ReactJS and NodeJS. As a full-stack developer, I
-        am adept at crafting seamless user experiences and implementing
-        innovative solutions to enhance performance optimization. <br /> Throughout my
-        career, I have successfully contributed to various projects, leveraging
-        my comprehensive knowledge of JavaScript and TypeScript. My commitment
-        to staying at the forefront of technological advancements allows me to
-        deliver cutting-edge solutions in the ever-evolving landscape of
-        software development.
+        I am an AI/ML engineer with hands-on experience building enterprise-grade
+        generative AI and conversational AI solutions. At Streebo, I design
+        LLM-powered chatbot workflows using Azure OpenAI, GPT and Google Gemini,
+        covering intent detection, entity extraction, contextual response generation
+        and task automation. <br /> I integrate these assistants with enterprise
+        systems through REST APIs, and I rely on prompt engineering, RAG and
+        thoughtful conversation design to make them scalable and reliable. I also
+        write architecture documents, technical designs and PoCs that help teams
+        adopt AI faster. <br /> Alongside my AI work, I am a full-stack developer
+        with experience in React, FastAPI and the MERN stack, so I can take a
+        solution from model to a polished user interface. With a B.Tech in Computer
+        Science and a deep-learning project in medical imaging (U-Net and CNN for
+        breast cancer detection), I enjoy turning complex problems into practical,
+        deployable products.
       </motion.p>
       <motion.div>
         <ul className="social relative flex gap-5 pt-4">
